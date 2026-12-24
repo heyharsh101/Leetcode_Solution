@@ -1,8 +1,8 @@
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
         Map<Integer, Integer> freq = new HashMap<>();
-        for (int n : nums) {
-            freq.put(n, freq.getOrDefault(n, 0)+1);
+        for (int n:nums) {
+            freq.put( n, freq.getOrDefault(n, 0)+1);
         }
         List<Integer>[] bucket = new List[nums.length + 1];
         for (int key:freq.keySet()) {
